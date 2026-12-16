@@ -171,7 +171,7 @@ def ecosystem(lang):
 <ul class="legend"><li><span></span>{h(t('current',lang))}</li><li><span class="dotted"></span>{h(t('experimental',lang))}</li><li><span class="dashed"></span>{h(t('planned',lang))}</li></ul>
 <div class="topology-body">
 <div class="core-node"><a href="{project_routes['nexus-core']}">NEXUS CORE</a><span>{h(choice(PROJECTS['nexus-core']['status'],lang))}</span></div>
-<div class="planned-link" aria-label="{h(t('planned',lang))}"><span aria-hidden="true">→</span></div>
+<div class="planned-link"><span class="sr-only">{h(t('planned',lang))}</span><span aria-hidden="true">→</span></div>
 <ul class="consumer-nodes">{proposed}</ul>
 </div></div></section>"""
 
