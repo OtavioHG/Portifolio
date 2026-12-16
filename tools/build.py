@@ -9,7 +9,7 @@ from xml.etree.ElementTree import Element, SubElement, tostring
 from content import GH, JOURNEY, LABS, ORIGIN, PROJECTS, SKILLS
 
 ROOT = Path(__file__).resolve().parents[1]
-PRIMARY = ("alphascope", "engrenagem-studio", "wdte", "trilinks", "portfolio")
+PRIMARY = ("alphascope", "engrenagem-studio", "wdte", "trilinks", "network-studies", "portfolio")
 FUTURE = ("nexus-core", "rea")
 
 UI = {
@@ -89,13 +89,13 @@ def header(lang, here, slug):
     other = relative(here, local_path(1-lang,slug))
     other_name = "PT" if lang else "EN"
     other_lang = "pt-BR" if lang else "en"
-    nav = "".join(f'<a href="{home}#{key}">{h(t(key,lang))}</a>' for key in ("projects","ecosystem","labs"))
+    nav = "".join(f'<a href="{home}#{key}">{h(t(key,lang))}</a>' for key in ("projects","ecosystem","labs","contact"))
     return f"""<a class="skip" href="#main">{h(t("skip",lang))}</a>
 <header class="top"><div class="shell top-inner">
 <a class="logo" href="{home}"><span class="logo-mark" aria-hidden="true">O</span><span>OtavioHG</span></a>
 <nav aria-label="{h(t("nav",lang))}">{nav}</nav>
 <div class="top-actions">
-<a class="locale" href="{other}" hreflang="{other_lang}" lang="{other_lang}" aria-label="{'Português brasileiro' if lang else 'English'}">{other_name}</a>
+<a class="locale" href="{other}" hreflang="{other_lang}" lang="{other_lang}" aria-label="{'PT · Português brasileiro' if lang else 'EN · English'}">{other_name}</a>
 <button type="button" id="theme" aria-pressed="false" data-system="{h(t('theme_system',lang))}" hidden><span aria-hidden="true">◐</span><span class="sr-only">{h(t('theme',lang))}</span></button>
 </div></div></header>"""
 
@@ -184,7 +184,7 @@ def home(lang):
         more = "".join(external(url, en if lang else pt) for pt,en,url in links)
         lab_cards.append(f'<article class="lab"><p class="lab-focus">{h(choice(focus,lang))}</p><h3>{h(title)}</h3><p>{h(choice(desc,lang))}</p><div class="lab-links">{more}</div></article>')
     journey = "".join(f'<li><h3>{h(choice(label,lang))}</h3><p>{h(choice(desc,lang))}</p></li>' for label,desc in JOURNEY)
-    body = f"""<main id="main">
+    body = f"""<main id="main" tabindex="-1">
 <section class="hero shell" aria-labelledby="title">
 <div class="hero-content">
 <p class="eyebrow">OtavioHG</p>
@@ -229,7 +229,7 @@ def detail(lang, slug):
     proof = "".join(f"<li>{external(url,en if lang else pt)}</li>" for pt,en,url in item["proof"])
     technologies = f'<section><h2>{h(t("technologies",lang))}</h2><ul class="chips">{stack}</ul></section>' if stack else ""
     architecture = f'<section class="detail-box"><h2>{h(t("concept" if slug=="nexus-core" else "architecture",lang))}</h2><ol class="flow">{flow}</ol></section>' if flow else ""
-    body = f"""<main id="main" class="shell detail">
+    body = f"""<main id="main" class="shell detail" tabindex="-1">
 <a class="back" href="{index}#projects"><span aria-hidden="true">←</span> {h(t('back',lang))}</a>
 <section class="detail-hero" aria-labelledby="title">
 <div><p class="status">{h(choice(item['status'],lang))}</p><h1 id="title">{h(name)}</h1><p>{h(choice(item['pitch'],lang))}</p></div>{mark(item['mark'])}

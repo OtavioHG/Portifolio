@@ -12,7 +12,7 @@ function applyTheme(value) {
   const theme = value === 'dark' || value === 'light' ? value : null;
   if (theme) document.documentElement.dataset.theme = theme;
   else delete document.documentElement.dataset.theme;
-  themeButton.setAttribute('aria-pressed', String(theme === 'light' || (!theme && !dark?.matches)));
+  themeButton.setAttribute('aria-pressed', String(theme === 'light' || (!theme && !(dark?.matches ?? true))));
 }
 
 themeButton.hidden = false;

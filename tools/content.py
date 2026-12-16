@@ -66,6 +66,18 @@ PROJECTS = {
         "scope": ("A documentação interna registra a validação de beta local. O lançamento comercial continua pendente.",
                   "Internal documentation records local beta validation. Commercial launch remains pending."),
     },
+    "network-studies": {
+        "name": "Estudos de redes", "name_en": "Network studies", "mark": "radar", "skills": ["cyber","systems"],
+        "status": ("Estudos defensivos", "Defensive studies"),
+        "pitch": ("Análise de tráfego e diagnóstico em ambientes autorizados.", "Traffic analysis and diagnostics in authorized environments."),
+        "description": ("Os exercícios exploram observação de tráfego, classificação de pacotes e diagnóstico básico, com um aplicativo didático e uma CLI independente.",
+                        "The exercises explore traffic observation, packet classification and basic diagnostics in a learning app and an independent CLI."),
+        "stack": ["Python", "Scapy", "Tkinter", "Go"],
+        "flow": (["Dados autorizados", "Observação e classificação", "Análise local"], ["Authorized inputs", "Observation and classification", "Local analysis"]),
+        "proof": [("Exercício de análise de pacotes", "Packet analysis exercise", f"{GH}/Wireshark-Python")],
+        "scope": ("A auditoria compilou os exemplos Python e Go do laboratório. Captura ao vivo e execução em rede ficaram fora da validação.",
+                  "The audit compiled the lab's Python and Go examples. Live packet capture and network execution were outside that validation."),
+    },
     "portfolio": {
         "name": "Portfólio OtavioHG", "name_en": "OtavioHG Portfolio", "mark": "signal", "skills": ["software","fullstack"],
         "status": ("Site estático", "Static website"),
