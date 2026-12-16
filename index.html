@@ -1,306 +1,129 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dev Portfolio | AI & Cybersecurity Expert</title>
-    <link rel="stylesheet" href="css/style.css">
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&family=Orbitron:wght@400;500;700;900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Desenvolvo sistemas que conectam software, dados e IA. Explore a arquitetura, as evidências e o estado real de cada projeto.">
+<meta name="theme-color" content="#0a1325" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#eff4fb" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OtavioHG · Engenharia de software · IA aplicada">
+<meta property="og:description" content="Desenvolvo sistemas que conectam software, dados e IA. Explore a arquitetura, as evidências e o estado real de cada projeto.">
+<meta property="og:url" content="https://otaviohg.github.io/Portifolio/">
+<meta property="og:image" content="https://otaviohg.github.io/Portifolio/docs/assets/portfolio-banner.png">
+<title>OtavioHG · Engenharia de software · IA aplicada</title>
+<link rel="canonical" href="https://otaviohg.github.io/Portifolio/">
+<link rel="alternate" hreflang="pt-BR" href="https://otaviohg.github.io/Portifolio/">
+<link rel="alternate" hreflang="en" href="https://otaviohg.github.io/Portifolio/en/">
+<link rel="alternate" hreflang="x-default" href="https://otaviohg.github.io/Portifolio/">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/main.js" defer></script>
 </head>
-<body class="bg-dark text-light">
-    <!-- Scanlines Overlay -->
-    <div class="scanlines"></div>
-    
-    <!-- Background Canvas -->
-    <canvas id="hero-canvas"></canvas>
-
-    <!-- Overlay / Loading Screen -->
-    <div id="loader" class="loader-wrapper">
-        <div class="loader-content">
-            <div class="glitch" data-text="INITIALIZING...">INITIALIZING...</div>
-            <div class="progress-bar">
-                <div class="progress-fill"></div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">
-                <span class="text-neon-blue">DEV</span><span class="text-neon-purple">_SYSTEMS</span>
-            </a>
-            <ul class="nav-links">
-                <li><a href="#home" class="nav-item active" data-en="Home" data-pt="Início">Início</a></li>
-                <li><a href="#about" class="nav-item" data-en="About" data-pt="Sobre">Sobre</a></li>
-                <li><a href="#skills" class="nav-item" data-en="Skills" data-pt="Skills">Skills</a></li>
-                <li><a href="#projects" class="nav-item" data-en="Projects" data-pt="Projetos">Projetos</a></li>
-                <li><a href="#contact" class="nav-item" data-en="Contact" data-pt="Contato">Contato</a></li>
-            </ul>
-            <div class="lang-switch">
-                <button id="lang-toggle" class="btn-lang">EN</button>
-            </div>
-            <div class="nav-toggle" id="mobile-menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-        </div>
-    </nav>
-
-    <main>
-        <!-- Hero Section -->
-        <section id="home" class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <h2 class="sub-headline" data-en="ACTIVE SYSTEM // v1.0.4" data-pt="SISTEMA ATIVO // v1.0.4">SISTEMA ATIVO // v1.0.4</h2>
-                    <h1 class="headline">
-                        <span class="glitch" data-text="FULLSTACK">FULLSTACK</span><br>
-                        <span class="text-neon-blue">DEVELOPER</span> & <br>
-                        <span class="text-neon-purple">AI ARCHITECT</span>
-                    </h1>
-                    <p class="hero-description" data-en="Developer focused on AI, Automation, Cybersecurity and High Complexity Systems." data-pt="Desenvolvedor focado em IA, Automação, Cybersecurity e Sistemas de Alta Complexidade.">
-                        Desenvolvedor focado em IA, Automação, Cybersecurity e Sistemas de Alta Complexidade.
-                    </p>
-                    <div class="hero-cta">
-                        <a href="#projects" class="btn btn-neon" data-en="EXPLORE PROJECTS" data-pt="EXPLORAR PROJETOS">EXPLORAR PROJETOS</a>
-                        <a href="#contact" class="btn btn-outline" data-en="CONTACT" data-pt="CONTATO">CONTATO</a>
-                    </div>
-                </div>
-            </div>
-            <div class="scroll-indicator">
-                <div class="mouse">
-                    <div class="wheel"></div>
-                </div>
-                <span data-en="SCROLL DOWN" data-pt="ROLANDO">ROLANDO</span>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="about section-padding">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title"><span class="text-neon-blue">01.</span> <span data-en="ABOUT_ME" data-pt="SOBRE_MIM">SOBRE_MIM</span></h2>
-                    <div class="header-line"></div>
-                </div>
-                <div class="about-grid">
-                    <div class="about-text">
-                        <p data-en="Self-taught developer passionate about technology, automation and artificial intelligence. My journey is driven by the curiosity to understand how complex systems work, from reverse engineering to the creation of advanced neural architectures." data-pt="Desenvolvedor autodidata apaixonado por tecnologia, automação e inteligência artificial. Minha jornada é movida pela curiosidade de entender como sistemas complexos funcionam, desde a engenharia reversa até a criação de arquiteturas neurais avançadas.">Desenvolvedor autodidata apaixonado por tecnologia, automação e inteligência artificial. Minha jornada é movida pela curiosidade de entender como sistemas complexos funcionam, desde a engenharia reversa até a criação de arquiteturas neurais avançadas.</p>
-                        <p data-en="Specialized in building professional CLI/TUI systems, intelligent automation tools and quantitative data analysis platforms. I have a solid background in Cybersecurity and OSINT, which allows me to build solutions that are not only efficient, but extremely secure." data-pt="Especializado em criar sistemas CLI/TUI profissionais, ferramentas de automação inteligente e plataformas de análise de dados quantitativos. Tenho um background sólido em Cybersecurity e OSINT, o que me permite construir soluções não apenas eficientes, mas extremamente seguras.">Especializado em criar sistemas CLI/TUI profissionais, ferramentas de automação inteligente e plataformas de análise de dados quantitativos. Tenho um background sólido em Cybersecurity e OSINT, o que me permite construir soluções não apenas eficientes, mas extremamente seguras.</p>
-                        <div class="about-stats">
-                            <div class="stat-item">
-                                <span class="stat-num text-neon-blue">IA</span>
-                                <span class="stat-label" data-en="Predictive Models" data-pt="Modelos Preditivos">Modelos Preditivos</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-num text-neon-purple">SEC</span>
-                                <span class="stat-label" data-en="Cybersecurity" data-pt="Cybersecurity">Cybersecurity</span>
-                            </div>
-                            <div class="stat-item">
-                                <span class="stat-num text-neon-green">AUTO</span>
-                                <span class="stat-label" data-en="Automations" data-pt="Automações">Automações</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="about-image-wrapper">
-                        <div class="image-border"></div>
-                        <div class="image-container">
-                            <img src="assets/profile.png" alt="Profile Picture" class="profile-img">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Skills Section -->
-        <section id="skills" class="skills section-padding">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title"><span class="text-neon-purple">02.</span> <span data-en="TECH_STACK" data-pt="STACK_TECNOLÓGICA">STACK_TECNOLÓGICA</span></h2>
-                    <div class="header-line"></div>
-                </div>
-                <div class="skills-grid">
-                    <div class="skill-category">
-                        <h3><i class="fas fa-code text-neon-blue"></i> <span data-en="LANGUAGES" data-pt="LINGUAGENS">LINGUAGENS</span></h3>
-                        <div class="skill-list">
-                            <div class="skill-item"><span>Python</span><div class="skill-bar"><div class="fill" style="width: 95%"></div></div></div>
-                            <div class="skill-item"><span>JavaScript/TS</span><div class="skill-bar"><div class="fill" style="width: 90%"></div></div></div>
-                            <div class="skill-item"><span>Go / Rust</span><div class="skill-bar"><div class="fill" style="width: 80%"></div></div></div>
-                            <div class="skill-item"><span>C#</span><div class="skill-bar"><div class="fill" style="width: 75%"></div></div></div>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h3><i class="fas fa-brain text-neon-purple"></i> AI & DATA</h3>
-                        <div class="skill-list">
-                            <div class="skill-item"><span>Transformers / NLP</span><div class="skill-bar"><div class="fill" style="width: 85%"></div></div></div>
-                            <div class="skill-item"><span>TensorFlow / PyTorch</span><div class="skill-bar"><div class="fill" style="width: 80%"></div></div></div>
-                            <div class="skill-item"><span>Pandas / Scikit-Learn</span><div class="skill-bar"><div class="fill" style="width: 90%"></div></div></div>
-                        </div>
-                    </div>
-                    <div class="skill-category">
-                        <h3><i class="fas fa-shield-alt text-neon-green"></i> CYBER & OPS</h3>
-                        <div class="skill-list">
-                            <div class="skill-item"><span>Linux / WSL</span><div class="skill-bar"><div class="fill" style="width: 95%"></div></div></div>
-                            <div class="skill-item"><span>Reverse Engineering</span><div class="skill-bar"><div class="fill" style="width: 75%"></div></div></div>
-                            <div class="skill-item"><span>Docker / Git</span><div class="skill-bar"><div class="fill" style="width: 85%"></div></div></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects Section -->
-        <section id="projects" class="projects section-padding">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title"><span class="text-neon-green">03.</span> <span data-en="CORE_PROJECTS" data-pt="PROJETOS_CORE">PROJETOS_CORE</span></h2>
-                    <div class="header-line"></div>
-                </div>
-                <div class="projects-grid">
-                    <!-- Dynamic Projects Load Here -->
-                </div>
-            </div>
-        </section>
-
-        <!-- Dashboard Section -->
-        <section id="dashboard" class="dashboard section-padding">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title"><span class="text-neon-purple">04.</span> SYSTEM_STATS</h2>
-                    <div class="header-line"></div>
-                </div>
-                <div class="dashboard-container">
-                    <div class="dashboard-grid">
-                        <div class="dashboard-item main-stat">
-                            <div class="stat-header">NEURAL_NET_STATUS</div>
-                            <div class="stat-content">
-                                <div class="stat-value text-neon-green" data-en="ACTIVE" data-pt="ATIVO">ATIVO</div>
-                                <div class="stat-sub" data-en="Uptime: 99.98%" data-pt="Uptime: 99.98%">Uptime: 99.98%</div>
-                                <div class="wave-container">
-                                    <div class="wave"></div>
-                                    <div class="wave"></div>
-                                    <div class="wave"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="dashboard-item">
-                            <div class="stat-header">CYBER_THREAT_LEVEL</div>
-                            <div class="stat-content">
-                                <div class="stat-value text-neon-blue" data-en="LOW" data-pt="BAIXO">BAIXO</div>
-                                <div class="stat-sub" data-en="Active Shields: 24/24" data-pt="Escudos Ativos: 24/24">Escudos Ativos: 24/24</div>
-                            </div>
-                        </div>
-                        <div class="dashboard-item">
-                            <div class="stat-header">AUTOMATION_EFFICIENCY</div>
-                            <div class="stat-content">
-                                <div class="stat-value text-neon-purple">94%</div>
-                                <div class="stat-sub" data-en="Tasks Optimized: 1.2k" data-pt="Tarefas Otimizadas: 1.2k">Tarefas Otimizadas: 1.2k</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Timeline Section -->
-        <section id="timeline" class="timeline section-padding">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title"><span class="text-neon-blue">05.</span> <span data-en="EVOLUTION_TIMELINE" data-pt="LINHA_DO_TEMPO">LINHA_DO_TEMPO</span></h2>
-                    <div class="header-line"></div>
-                </div>
-                <div class="timeline-wrapper">
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">2026</div>
-                        <div class="timeline-content">
-                            <h3>Fullstack AI Engineer</h3>
-                            <p data-en="Specialization in Transformer architectures and high-performance automated quantitative systems." data-pt="Especialização em arquiteturas de Transformers e sistemas quantitativos automatizados de alto desempenho.">Especialização em arquiteturas de Transformers e sistemas quantitativos automatizados de alto desempenho.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">2024</div>
-                        <div class="timeline-content">
-                            <h3 data-en="Cybersecurity Specialist" data-pt="Especialista em Cybersecurity">Especialista em Cybersecurity</h3>
-                            <p data-en="Focus on vulnerability analysis, reverse engineering and advanced OSINT tools." data-pt="Foco em análise de vulnerabilidades, engenharia reversa e ferramentas avançadas de OSINT.">Foco em análise de vulnerabilidades, engenharia reversa e ferramentas avançadas de OSINT.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-date">2022</div>
-                        <div class="timeline-content">
-                            <h3>Automation Developer</h3>
-                            <p data-en="Creation of intelligent bots and scalable web scraping tools for data mining." data-pt="Criação de bots inteligentes e ferramentas de web scraping escaláveis para mineração de dados.">Criação de bots inteligentes e ferramentas de web scraping escaláveis para mineração de dados.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="contact section-padding">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title"><span class="text-neon-blue">06.</span> <span data-en="CONTACT_INIT" data-pt="CONTATO_INIT">CONTATO_INIT</span></h2>
-                    <div class="header-line"></div>
-                </div>
-                <div class="contact-wrapper">
-                    <div class="contact-info">
-                        <h3 data-en="ESTABLISH CONNECTION" data-pt="ESTABELECER CONEXÃO">ESTABELECER CONEXÃO</h3>
-                        <p data-en="I'm always open to new challenges, collaborations on AI projects or automation and security consulting." data-pt="Estou sempre aberto a novos desafios, colaborações em projetos de IA ou consultorias de automação e segurança.">Estou sempre aberto a novos desafios, colaborações em projetos de IA ou consultorias de automação e segurança.</p>
-                        <ul class="contact-list">
-                            <li><i class="fas fa-envelope text-neon-blue"></i> otaviobhzero@gmail.com</li>
-                            <li><i class="fas fa-envelope text-neon-purple"></i> otaviohenriquegregorio@gmail.com</li>
-                            <li><i class="fab fa-github text-neon-blue"></i> github.com/OtavioHG</li>
-                            <li><i class="fab fa-linkedin text-neon-green"></i> linkedin.com/in/otavio-henrique-gregorio/</li>
-                        </ul>
-                    </div>
-                    <form class="contact-form">
-                        <div class="form-group">
-                            <input type="text" placeholder="NOME_USUÁRIO" data-placeholder-en="USER_NAME" data-placeholder-pt="NOME_USUÁRIO" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" placeholder="EMAIL_CONTATO" data-placeholder-en="CONTACT_EMAIL" data-placeholder-pt="EMAIL_CONTATO" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea placeholder="MENSAGEM_CRIPTOGRAFADA" data-placeholder-en="ENCRYPTED_MESSAGE" data-placeholder-pt="MENSAGEM_CRIPTOGRAFADA" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-neon" data-en="SEND_PACKET" data-pt="ENVIAR_PACOTE">ENVIAR_PACOTE</button>
-                    </form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo logo">
-                    <span class="text-neon-blue">DEV</span><span class="text-neon-purple">_SYSTEMS</span>
-                </div>
-                <div class="footer-copy">
-                    &copy; 2026 DESIGNED & BUILT BY CYBER_EXPERT. ALL RIGHTS RESERVED.
-                </div>
-                <div class="footer-socials">
-                    <a href="#"><i class="fab fa-github"></i></a>
-                    <a href="#"><i class="fab fa-linkedin"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="js/main.js"></script>
-    <script src="js/three-bg.js"></script>
+<body>
+<a class="skip" href="#main">Pular para conteúdo</a>
+<header class="top"><div class="shell top-inner">
+<a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">O</span><span>OtavioHG</span></a>
+<nav aria-label="Navegação principal"><a href="index.html#projects">Projetos</a><a href="index.html#ecosystem">Ecossistema</a><a href="index.html#labs">Laboratórios</a><a href="index.html#contact">Contato</a></nav>
+<div class="top-actions">
+<a class="locale" href="en/index.html" hreflang="en" lang="en" aria-label="EN · English">EN</a>
+<button type="button" id="theme" aria-pressed="false" data-system="Tema do sistema" hidden><span aria-hidden="true">◐</span><span class="sr-only">Tema claro</span></button>
+</div></div></header>
+<main id="main" tabindex="-1">
+<section class="hero shell" aria-labelledby="title">
+<div class="hero-content">
+<p class="eyebrow">OtavioHG</p>
+<h1 id="title">Engenharia de software<br><em>e inteligência aplicada.</em></h1>
+<p class="hero-copy">Desenvolvo sistemas que conectam software, dados e IA. Explore a arquitetura, as evidências e o estado real de cada projeto.</p>
+<div class="hero-actions"><a class="button solid" href="#projects">Explorar projetos <span aria-hidden="true">↓</span></a><a class="external" href="https://github.com/OtavioHG">GitHub <span aria-hidden="true">↗</span></a></div>
+</div>
+<div class="hero-visual" aria-hidden="true">
+<div class="visual-frame"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><i class="axis horizontal"></i><i class="axis vertical"></i><i class="beam beam-one"></i><i class="beam beam-two"></i><i class="beam beam-three"></i><span class="point point-a"></span><span class="point point-b"></span><span class="point point-c"></span><span class="point point-origin"></span></div>
+</div></section>
+<section class="section shell" id="projects" aria-labelledby="projects-title">
+<div class="section-head"><h2 id="projects-title">Explorador de projetos</h2><p>Filtre por competência para ver onde cada técnica aparece na prática.</p></div>
+<form class="filter-bar" id="filters" hidden>
+<div><label for="skill">Competência</label><select id="skill" name="skill"><option value="all">Todas as competências</option><option value="ai">Inteligência artificial</option><option value="software">Engenharia de software</option><option value="fullstack">Desenvolvimento fullstack</option><option value="backend">Backend</option><option value="data">Ciência de dados</option><option value="ml">Machine learning</option><option value="cyber">Cibersegurança</option><option value="automation">Automação</option><option value="systems">Engenharia de sistemas</option><option value="research">Pesquisa e desenvolvimento</option></select></div>
+<div><label for="query">Buscar projeto</label><input id="query" name="query" type="search" autocomplete="off"></div>
+<button class="button minimal" type="reset">Limpar filtros</button>
+</form>
+<p id="results" class="result-count" role="status" data-one="projeto encontrado" data-many="projetos encontrados"></p>
+<p id="empty" hidden>Nenhum projeto corresponde aos filtros.</p>
+<div class="project-grid"><article class="card" data-skills="data ml automation research" data-search="AlphaScope Do dado de mercado à simulação de uma estratégia. Reúne fontes de mercado, atributos e hipóteses em um único fluxo de pesquisa quantitativa, com backtesting e paper trading. Ciência de dados Machine learning Automação Pesquisa e desenvolvimento Python pandas NumPy FastAPI Em pesquisa">
+<div class="mark mark-signal" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="card-body">
+<p class="status">Em pesquisa</p><h3>AlphaScope</h3>
+<p>Do dado de mercado à simulação de uma estratégia.</p>
+<ul class="chips"><li>Ciência de dados</li><li>Machine learning</li><li>Automação</li></ul>
+<a class="card-link" href="projects/alphascope/index.html" aria-label="Ver projeto · AlphaScope">Ver projeto <span aria-hidden="true">↗</span></a>
+</div></article><article class="card" data-skills="ai software backend automation systems research" data-search="Engrenagem Studio Contexto de engenharia que atravessa sessões. Organiza decisões do projeto, memória persistente e sessões de agentes em um workspace local com recuperação. Inteligência artificial Engenharia de software Backend Automação Engenharia de sistemas Pesquisa e desenvolvimento Python SQLite JavaScript Protótipo local">
+<div class="mark mark-mesh" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="card-body">
+<p class="status">Protótipo local</p><h3>Engrenagem Studio</h3>
+<p>Contexto de engenharia que atravessa sessões.</p>
+<ul class="chips"><li>Inteligência artificial</li><li>Engenharia de software</li><li>Backend</li></ul>
+<a class="card-link" href="projects/engrenagem-studio/index.html" aria-label="Ver projeto · Engrenagem Studio">Ver projeto <span aria-hidden="true">↗</span></a>
+</div></article><article class="card" data-skills="ai data backend research" data-search="WDTE Oportunidades de mercado com evidência rastreável. Relaciona sinais de mercado, registros de evidência e hipóteses de oportunidade para que a análise possa ser revisitada. Inteligência artificial Ciência de dados Backend Pesquisa e desenvolvimento Python SQLite JavaScript Pré-release 3.0.0">
+<div class="mark mark-radar" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="card-body">
+<p class="status">Pré-release 3.0.0</p><h3>WDTE</h3>
+<p>Oportunidades de mercado com evidência rastreável.</p>
+<ul class="chips"><li>Inteligência artificial</li><li>Ciência de dados</li><li>Backend</li></ul>
+<a class="card-link" href="projects/wdte/index.html" aria-label="Ver projeto · WDTE">Ver projeto <span aria-hidden="true">↗</span></a>
+</div></article><article class="card" data-skills="software fullstack backend" data-search="TríLinks Um marketplace para freelancers e contratantes. Organiza a descoberta de serviços e o fluxo de contratação em uma aplicação fullstack. Engenharia de software Desenvolvimento fullstack Backend  Beta local privado">
+<div class="mark mark-mesh" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="card-body">
+<p class="status">Beta local privado</p><h3>TríLinks</h3>
+<p>Um marketplace para freelancers e contratantes.</p>
+<ul class="chips"><li>Engenharia de software</li><li>Desenvolvimento fullstack</li><li>Backend</li></ul>
+<a class="card-link" href="projects/trilinks/index.html" aria-label="Ver projeto · TríLinks">Ver projeto <span aria-hidden="true">↗</span></a>
+</div></article><article class="card" data-skills="cyber systems" data-search="Estudos de redes Análise de tráfego e diagnóstico em ambientes autorizados. Os exercícios exploram observação de tráfego, classificação de pacotes e diagnóstico básico, com um aplicativo didático e uma CLI independente. Cibersegurança Engenharia de sistemas Python Scapy Tkinter Go Estudos defensivos">
+<div class="mark mark-radar" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="card-body">
+<p class="status">Estudos defensivos</p><h3>Estudos de redes</h3>
+<p>Análise de tráfego e diagnóstico em ambientes autorizados.</p>
+<ul class="chips"><li>Cibersegurança</li><li>Engenharia de sistemas</li></ul>
+<a class="card-link" href="projects/network-studies/index.html" aria-label="Ver projeto · Estudos de redes">Ver projeto <span aria-hidden="true">↗</span></a>
+</div></article><article class="card" data-skills="software fullstack" data-search="Portfólio OtavioHG Um índice bilíngue de projetos, decisões e evidências. Combina páginas estáticas, navegação progressiva e um explorador por competência, preparado para GitHub Pages. Engenharia de software Desenvolvimento fullstack HTML CSS JavaScript Python Site estático">
+<div class="mark mark-signal" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="card-body">
+<p class="status">Site estático</p><h3>Portfólio OtavioHG</h3>
+<p>Um índice bilíngue de projetos, decisões e evidências.</p>
+<ul class="chips"><li>Engenharia de software</li><li>Desenvolvimento fullstack</li></ul>
+<a class="card-link" href="projects/portfolio/index.html" aria-label="Ver projeto · Portfólio OtavioHG">Ver projeto <span aria-hidden="true">↗</span></a>
+</div></article><article class="card" data-skills="ai systems research" data-search="NEXUS CORE Uma camada opcional para provedores e modelos de IA. A proposta reúne roteamento de modelos, contratos de provedores e acompanhamento de uso e custo. A revisão de origem e publicação está pendente. Inteligência artificial Engenharia de sistemas Pesquisa e desenvolvimento  Apresentação futura">
+<div class="mark mark-radar" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="card-body">
+<p class="status">Apresentação futura</p><h3>NEXUS CORE</h3>
+<p>Uma camada opcional para provedores e modelos de IA.</p>
+<ul class="chips"><li>Inteligência artificial</li><li>Engenharia de sistemas</li><li>Pesquisa e desenvolvimento</li></ul>
+<a class="card-link" href="projects/nexus-core/index.html" aria-label="Ver projeto · NEXUS CORE">Ver projeto <span aria-hidden="true">↗</span></a>
+</div></article><article class="card" data-skills="cyber systems research" data-search="REA Pesquisa em engenharia reversa e análise computacional. Reverse Engineer Anything é uma proposta de pesquisa sobre análise de software. Escopo, implementação e evidências ainda serão definidos. Cibersegurança Engenharia de sistemas Pesquisa e desenvolvimento  Planejado">
+<div class="mark mark-mesh" aria-hidden="true"><span></span><span></span><span></span></div>
+<div class="card-body">
+<p class="status">Planejado</p><h3>REA</h3>
+<p>Pesquisa em engenharia reversa e análise computacional.</p>
+<ul class="chips"><li>Cibersegurança</li><li>Engenharia de sistemas</li><li>Pesquisa e desenvolvimento</li></ul>
+<a class="card-link" href="projects/rea/index.html" aria-label="Ver projeto · REA">Ver projeto <span aria-hidden="true">↗</span></a>
+</div></article></div>
+</section>
+<section class="section ecosystem shell" id="ecosystem" aria-labelledby="ecosystem-title">
+<div class="section-head"><h2 id="ecosystem-title">Ecossistema</h2><p>Os projetos atuais funcionam de forma independente. O mapa mostra onde uma infraestrutura compartilhada poderia entrar no futuro.</p></div>
+<div class="topology">
+<ul class="legend"><li><span></span>Existente · execução independente</li><li><span class="dotted"></span>Experimental · sem integração verificada</li><li><span class="dashed"></span>Planejado · ligação opcional</li></ul>
+<div class="topology-body">
+<div class="core-node"><a href="projects/nexus-core/index.html">NEXUS CORE</a><span>Apresentação futura</span></div>
+<div class="planned-link"><span class="sr-only">Planejado · ligação opcional</span><span aria-hidden="true">→</span></div>
+<ul class="consumer-nodes"><li><a href="projects/engrenagem-studio/index.html">Engrenagem Studio</a><span>Protótipo local</span></li><li><a href="projects/wdte/index.html">WDTE</a><span>Pré-release 3.0.0</span></li><li><a href="projects/rea/index.html">REA</a><span>Planejado</span></li></ul>
+</div></div></section>
+<section class="section shell" id="labs" aria-labelledby="labs-title">
+<div class="section-head"><h2 id="labs-title">Laboratórios</h2><p>Três coleções independentes, preparadas para revisão privada. Os links apontam para exemplos públicos nas origens.</p></div>
+<div class="lab-grid"><article class="lab"><p class="lab-focus">Python, Go e fundamentos de redes neurais</p><h3>Programming Engineering Lab</h3><p>Da lógica e orientação a objetos a notebooks e programas de linha de comando.</p><div class="lab-links"><a class="external" href="https://github.com/OtavioHG/Jogo-da-velha-em-Go-">Exercício em Go <span aria-hidden="true">↗</span></a><a class="external" href="https://github.com/OtavioHG/Aquecimento-de-Redes-Neurais">Notebook de redes neurais <span aria-hidden="true">↗</span></a></div></article><article class="lab"><p class="lab-focus">Criptografia e redes</p><h3>Cybersecurity Lab</h3><p>Estudos defensivos de cifras, análise de tráfego e diagnóstico em ambientes autorizados.</p><div class="lab-links"><a class="external" href="https://github.com/OtavioHG/Wireshark-Python">Análise de tráfego em Python <span aria-hidden="true">↗</span></a></div></article><article class="lab"><p class="lab-focus">Web, persistência e automação</p><h3>Software Engineering Lab</h3><p>Exercícios Flask, SQLite e Selenium. A seleção de autenticação é um template estático.</p><div class="lab-links"></div></article></div></section>
+<section class="section about shell" id="about" aria-labelledby="about-title">
+<div><h2 id="about-title">Sobre</h2><p>Meu trabalho de estudo e desenvolvimento vai de modelagem de dados e aplicações web a sistemas de IA com contexto persistente. Organizo o portfólio para facilitar a revisão do código, das decisões técnicas e dos limites de cada projeto.</p></div>
+<div><h2>Jornada de aprendizado</h2><ol class="journey"><li><h3>Fundamentos e modelagem</h3><p>Exercícios de Python, orientação a objetos e programas Go.</p></li><li><h3>Aplicações e automação</h3><p>Rotas Flask, persistência SQLite, coleta e fluxos de marketplace.</p></li><li><h3>Dados e sistemas assistidos por IA</h3><p>Simulação quantitativa, evidências rastreáveis e memória persistente de engenharia.</p></li></ol></div></section>
+<section class="shell contact" id="contact" aria-labelledby="contact-title">
+<div><h2 id="contact-title">Converse comigo no GitHub</h2><p>Acompanhe os projetos públicos e o trabalho em andamento no perfil OtavioHG.</p></div><a class="external" href="https://github.com/OtavioHG">GitHub <span aria-hidden="true">↗</span></a></section>
+</main>
+<footer class="shell footer"><p><strong>OtavioHG</strong> · Portfólio de engenharia de software</p><a class="external" href="https://github.com/OtavioHG">GitHub <span aria-hidden="true">↗</span></a></footer>
 </body>
 </html>
